@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Algoritmi strojnog učenja</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+      h1,
+      h2 {
+        color: #333;
+      }
+      .section {
+        background: white;
+        margin: 20px 0;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      .nadzirano {
+        border-left: 5px solid #4caf50;
+      }
+      .nenadzirano {
+        border-left: 5px solid #ff9800;
+      }
+      ul {
+        list-style-type: none;
+        padding: 0;
+      }
+      li {
+        background: #f9f9f9;
+        margin: 10px 0;
+        padding: 12px;
+        border-radius: 4px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: left;
+      }
+      th {
+        background: #eee;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Algoritmi strojnog učenja</h1>
+
+    <div class="section nadziran">
+      <h2>🟢 Nadzirano učenje</h2>
+      <p>Podaci imaju oznake. Cilj: predviđanje ili klasifikacija.</p>
+      <ul>
+        <li>
+          <strong>Linearna regresija</strong> - predviđa brojke (cijene kuća,
+          temperature)
+        </li>
+        <li>
+          <strong>Logistička regresija</strong> - klasifikacija da/ne (spam,
+          bolest)
+        </li>
+        <li><strong>Stabla odlučivanja</strong> - hijerarhija odluka</li>
+        <li><strong>SVM</strong> - najbolja granica između klasa</li>
+      </ul>
+    </div>
+
+    <div class="section nenadzirano">
+      <h2>🟠 Nenadzirano učenje</h2>
+      <p>Bez oznaka. Cilj: pronaći strukturu u podacima.</p>
+      <ul>
+        <li>
+          <strong>K-sredina (K-Means)</strong> - grupira podatke u klastere
+        </li>
+        <li><strong>PCA</strong> - smanjuje broj varijabli</li>
+        <li><strong>t-SNE</strong> - vizualizira složene podatke</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Usporedba</h2>
+      <table>
+        <tr>
+          <th></th>
+          <th>Nadzirano</th>
+          <th>Nenadzirano</th>
+        </tr>
+        <tr>
+          <td><strong>Oznake podataka</strong></td>
+          <td>Da ✓</td>
+          <td>Ne ✗</td>
+        </tr>
+        <tr>
+          <td><strong>Cilj</strong></td>
+          <td>Predviđanje</td>
+          <td>Otkrivanje</td>
+        </tr>
+        <tr>
+          <td><strong>Primjeri</strong></td>
+          <td>Klasifikacija</td>
+          <td>Klastering</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
